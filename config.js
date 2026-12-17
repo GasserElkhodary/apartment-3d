@@ -3,7 +3,7 @@ export const CONFIG = {
   height: 2.9, ext: 0.25, int: 0.12, doorH: 2.1,
   rooms: [
     {id:'reception', bulk:true, name:'Reception', dims:'9.0 × 3.0 m · 3 pieces', floor:'tile', pts:[[0,0],[9,0],[9,3],[0,3]],
-     view:{cam:[0.3,1.65,2.8], target:[8,1.0,1.1]}},
+     view:{cam:[0.3,1.65,1.4], target:[8,1.0,1.6]}},
     {id:'kitchen', name:'Kitchen', dims:'2.5 × 2.3 m · half wall', floor:'tile', pts:[[0,3],[2.5,3],[2.5,5.3],[0,5.3]],
      view:{cam:[1.2,1.65,2.15], target:[1.5,0.95,4.9]}},
     {id:'corridor', name:'Hall', floor:'tile', pts:[[2.5,3],[4.55,3],[4.55,4.65],[2.5,4.65]], nolabel:true},
@@ -21,7 +21,7 @@ export const CONFIG = {
   // [x1,z1,x2,z2, kind, openings]; opening: {at (m from start), w, type: door|main|window|slider, sill, h, swing:±1}
   walls: [
     [0,0,9,0,'ext',[{at:0.8,w:2.4,type:'window',sill:0.6,h:1.9},{at:4.4,w:2.4,type:'window',sill:0.6,h:1.9},{at:7.0,w:1.6,type:'window',sill:0.9,h:1.6}]],
-    [0,0,0,3,'ext',[{at:0.6,w:0.9,type:'window',sill:1.25,h:1.0,frosted:true},{at:1.95,w:0.95,type:'main',swing:-1}]],
+    [0,0,0,3,'ext',[{at:0.15,w:0.6,type:'window',sill:1.25,h:1.0,frosted:true},{at:0.9,w:0.95,type:'main',swing:-1}]],
     [9,0,9,3,'ext',[{at:0.15,w:0.95,type:'slider'},{at:1.95,w:0.85,type:'door',swing:-1}]],
     [9,3,9,4.35,'int',[]],
     [9,1.2,12.05,1.2,'ext',[{at:1.1,w:1.4,type:'window',sill:0.9,h:1.5}]],
@@ -46,12 +46,12 @@ export const CONFIG = {
   // furniture: t = type, x/z = footprint centre, r = rotation in degrees (0 = front faces +z / south)
   furniture: [
     // Reception piece 1: dining, in front of the open kitchen
-    {t:'dining',x:1.75,z:1.3,w:1.8,d:0.9},
+    {t:'dining',x:1.9,z:1.3,w:1.8,d:0.9},
     // Reception piece 2: formal salon
     {t:'rug',x:4.45,z:1.5,w:2.5,d:2.0,c:'#d9cdbb'},
     {t:'sofa',x:4.5,z:0.6,r:0,w:2.0,d:0.85},
     {t:'sofa',x:4.5,z:2.42,r:180,w:1.6,d:0.8},
-    {t:'armchair',x:3.05,z:1.45,r:90},
+    {t:'armchair',x:3.2,z:1.45,r:90},
     {t:'coffeeTable',x:4.5,z:1.5,w:1.0,d:0.55},
     // Reception piece 3: TV living (TV on the bedroom-1 wall; east wall kept for terrace + bedroom doors)
     {t:'rug',x:7.35,z:1.55,w:2.4,d:1.8,c:'#cfc6b8'},
